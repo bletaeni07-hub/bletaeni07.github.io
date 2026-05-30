@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oceani di Conoscenza: Viaggi e Parole della Marina</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      color: #2c3e50;
+    }
+
+    header {
+      background: linear-gradient(to right, #001f3f, #0074D9);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0 0 10px;
+    }
+
+    header p {
+      font-size: 1.3em;
+    }
+
+    section {
+      padding: 50px 8%;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #0074D9;
+      border-bottom: 2px solid #0074D9;
+      margin-bottom: 30px;
+    }
+
+    /* Glossario */
+    .glossario {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+
+    .termine {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+    }
+
+    .termine img {
+      width: 100%;
+      max-width: 200px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .termine h3 {
+      margin: 10px 0 5px;
+      font-size: 1.2em;
+      color: #003366;
+    }
+
+    .termine p {
+      font-size: 0.95em;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    /* Mappa e zone */
+    .mappa-container {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .mappa-container iframe {
+      width: 100%;
+      max-width: 900px;
+      height: 450px;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+
+    .zone {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .zona {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .zona h3 {
+      color: #003366;
+      margin-top: 0;
+    }
+
+    .zona p {
+      font-size: 1em;
+      color: #444;
+    }
+
+    footer {
+      background: #001f3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      background: #0074D9;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-top: 10px;
+      display: inline-block;
+    }
+
+    footer a:hover {
+      background: #005fa3;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      section {
+        padding: 40px 5%;
+      }
+
+      header h1 {
+        font-size: 2.5em;
+      }
+
+      header p {
+        font-size: 1.1em;
+      }
+
+      .glossario {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .zona h3 {
+        font-size: 1.5em;
+      }
+
+      .zona p {
+        font-size: 1.1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Onde e Parole</h1>
+    <p>Scopri i termini navali e dove opera oggi la U.S. Navy</p>
+  </header>
+
+  <!-- GLOSSARIO -->
+  <section>
+    <h2>Mare in Immagini</h2>
+    <div class="glossario">
+
+      <div class="termine">
+        <img src="https://www.informazionimarittime.com/userFile/documents/img/33861_Scirocco1_thumb01.jpg" alt="Destroyer">
+        <h3>Destroyer</h3>
+        <p>Nave da guerra veloce e manovrabile, usata per scortare flotte e difendersi da minacce aeree e sottomarine.</p>
+      </div>
+
+      <div class="termine">
+        <img src="https://cdn.britannica.com/34/94834-050-16DB7EEB/USS-Carl-Vinson-aircraft-carrier-US-Navy-2005.jpg" alt="Aircraft Carrier">
+        <h3>Aircraft Carrier</h3>
+        <p>Portaerei: base mobile per aerei militari, cuore della proiezione di potenza della Marina americana.</p>
+      </div>
+
+      <div class="termine">
+        <img src="https://www.operationmilitarykids.org/wp-content/uploads/2019/08/navy-sonar-technician-st-at-work.png" alt="Sonar">
+        <h3>Sonar</h3>
+        <p>Sistema che utilizza onde sonore per rilevare oggetti sott'acqua, come sottomarini o mine.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAPPA E ZONE OPERATIVE -->
+  <section>
+    <h2>Avventure Marine</h2>
+
+    <div class="mappa-container">
+      <!-- Mappa statica (puoi sostituirla con una mappa interattiva) -->
+      <img src="https://cdn.gelestatic.it/limesonline/www/2019/12/collana_di_perle_edito_1219.jpg" alt="Mappa Oceano Pacifico">
+    </div>
+
+    <div class="zone">
+      <div class="zona">
+        <h3>Pacifico Occidentale</h3>
+        <p>Regione strategica per pattugliamenti e deterrenza. Include basi come Guam e operazioni nel Mar Cinese Meridionale.</p>
+      </div>
+
+      <div class="zona">
+        <h3>Mediterraneo</h3>
+        <p>Presenza navale stabile grazie alla 6ª Flotta USA. Operazioni NATO, missioni di pace e risposta rapida.</p>
+      </div>
+
+      <div class="zona">
+        <h3>Golfo Persico</h3>
+        <p>Controllo di rotte energetiche e sicurezza marittima. Operazioni nel Golfo di Oman e Stretto di Hormuz.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Esplora Voci del Mare</p>
+    <a href="pagina 8.html">clicca qui</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Marina Militare USA</title>
+    
+    <!-- Aggiunta di Google Fonts per una tipografia moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Tahoma', sans-serif;
+            background-color: rgb(3, 0, 98);
+            background-size: cover;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.65);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        .login-box {
+            background-color: #5fb6e1;
+            padding: 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 0 20px #ffb8f4;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #ffb8f4;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        p {
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        input[type="submit"] {
+            background-color: #ffb8f4;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ff9be1; /* Aggiunto colore per hover */
+        }
+
+        input[type="submit"]:active {
+            background-color: #e68cc4; /* Colore per clic del pulsante */
+        }
+
+        .footer {
+            margin-top: 20px;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1em;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #fffefe;
+        }
+
+        /* Responsività per schermi più piccoli */
+        @media (max-width: 768px) {
+            .login-box {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            input[type="text"],
+            input[type="password"] {
+                width: 100%;
+            }
+
+            input[type="submit"] {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+        <div class="login-box">
+            <h1>Area Riservata</h1>
+            <p>Accedi per contenuti esclusivi della Marina Militare Americana</p>
+            <form action="pagina 5.html" method="get">
+                <input type="text" name="utente" placeholder="Nome utente" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <input type="submit" value="Accedi">
+            </form>
+            
+            <div class="footer">
+                <a href="pagina 1.html">Torna alla Home</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timeline Eroica</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #003366, #005fa3);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.5em;
+      font-style: italic;
+      margin-top: 0;
+    }
+
+    nav {
+      background-color: #004e92;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.2em;
+      margin: 0 20px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      background-color: #0074D9;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #005fa3;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 60px 10%;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      border-bottom: 3px solid #0074D9;
+      margin-bottom: 30px;
+      color: #003366;
+    }
+
+    .hero-card {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+
+    .hero-card img {
+      max-width: 320px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .hero-card img:hover {
+      transform: scale(1.05);
+    }
+
+    .hero-info {
+      flex: 1;
+      font-size: 1.1em;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 50px;
+      margin-top: 30px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: #0074D9;
+    }
+
+    .timeline-event {
+      position: relative;
+      margin-bottom: 40px;
+    }
+
+    .timeline-event h3 {
+      margin: 0 0 10px;
+      font-size: 1.6em;
+      color: #003366;
+    }
+
+    .timeline-event p {
+      margin: 0;
+      color: #555;
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+
+    footer {
+      background: #001f3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.2em;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      background-color: #0074D9;
+      padding: 12px 24px;
+      border-radius: 8px;
+      margin-top: 15px;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+
+    footer a:hover {
+      background-color: #005fa3;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.5em;
+      }
+
+      header p {
+        font-size: 1.3em;
+      }
+
+      .hero-card {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .timeline {
+        padding-left: 20px;
+      }
+
+      .timeline-event {
+        padding-left: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Timeline Eroica</h1>
+    <p>Uomini, donne e innovazioni che hanno forgiato la storia della U.S. Navy</p>
+  </header>
+
+  <!-- NAVIGAZIONE -->
+  <nav>
+    <a href="pagina 1.html">Home</a>
+  </nav>
+
+  <!-- SEZIONE EROI -->
+  <section>
+    <h2>Oceanic Guardians</h2>
+
+    <div class="hero-card">
+      <img src="https://media.defense.gov/2020/Jul/23/2002463329/2640/1485/0/200723-N-SH402-1003.JPG" alt="Michael P. Murphy">
+      <div class="hero-info">
+        <h3>Lt. Michael P. Murphy</h3>
+        <p>
+          Ricevette la Medal of Honor postuma per il suo eroismo in Afghanistan (2005), durante l'operazione "Red Wings". 
+          Uscì allo scoperto sotto il fuoco nemico per chiedere soccorsi via radio, sacrificando la propria vita per salvare la sua squadra.
+        </p>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <img src="https://th.bing.com/th/id/R.8876414a61b0c507d584b3a91f824a43?rik=8v8Ew7UkGlya3w&riu=http%3a%2f%2fteawithtesla.com%2fwp-content%2fuploads%2f2019%2f12%2fgracehopper-768x963.jpeg&ehk=hzHDutCoorAokaja5In9lZwjJrlI%2fpvoo4G3Kz125BQ%3d&risl=&pid=ImgRaw&r=0" alt="Grace Hopper">
+      <div class="hero-info">
+        <h3>Rear Adm. Grace Hopper</h3>
+        <p>
+            Grace Hopper, Ammiraglio di Divisione della Marina degli Stati Uniti, è una delle pioniere dell'informatica. Nata nel 1906, lavorò al progetto del Harvard Mark I durante la Seconda Guerra Mondiale e creò il linguaggio di programmazione COBOL. È famosa per aver sviluppato il primo compilatore e per aver coniato il termine "debugging". Raggiunse il grado di Ammiraglio di Divisione, un traguardo raro per una donna, e fu una grande sostenitrice delle donne nelle STEM. Dopo il pensionamento, continuò a ricevere numerosi riconoscimenti, tra cui la Medaglia Presidenziale della Libertà.
+        </p>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <img src="https://th.bing.com/th/id/R.5b261e8c1ee253f796d1a724777638c3?rik=CNDUw37lX1uYlQ&riu=http%3a%2f%2fimages2.corriereobjects.it%2fmethode_image%2fsocialshare%2f2018%2f03%2f21%2f91102440-2cf2-11e8-af9b-02aca5d1ad11.jpg&ehk=UXeCv4lseNh8cQD1oDVG82%2beijjzOOe3DYVGjrI9dZs%3d&risl=&pid=ImgRaw&r=0" alt="USS The Sullivans">
+      <div class="hero-info">
+        <h3>I fratelli Sullivan</h3>
+        <p>
+          Cinque fratelli servirono insieme sulla USS Juneau nella Seconda Guerra Mondiale. Morirono tutti nell’affondamento della nave nel 1942.
+          In loro onore, la Marina ha dedicato due navi col nome "The Sullivans".
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE TIMELINE -->
+  <section>
+    <h2>Rotte d'Onore</h2>
+    <div class="timeline">
+
+      <div class="timeline-event">
+        <h3> 1775 – Nascita della U.S. Navy</h3>
+        <p>Il Congresso Continentale approva la creazione della Marina durante la Guerra d'Indipendenza americana.</p>
+      </div>
+
+      <div class="timeline-event">
+        <h3> 1812 – Guerra Anglo-Americana</h3>
+        <p>Le navi americane guadagnano fama nel conflitto contro la Royal Navy britannica.</p>
+      </div>
+
+      <div class="timeline-event">
+        <h3> 1941–1945 – Seconda Guerra Mondiale</h3>
+        <p>La Marina gioca un ruolo chiave nelle battaglie del Pacifico, tra cui Midway e Okinawa.</p>
+      </div>
+
+      <div class="timeline-event">
+        <h3> 1955 – Primo sottomarino nucleare</h3>
+        <p>Il lancio dell'USS Nautilus segna l'inizio dell'era nucleare navale.</p>
+      </div>
+
+      <div class="timeline-event">
+        <h3> 1978 – Prime donne a bordo</h3>
+        <p>La Marina inizia ad ammettere ufficialmente donne in servizio a bordo di navi da guerra.</p>
+      </div>
+
+      <div class="timeline-event">
+        <h3> 2001 – Guerra al terrorismo</h3>
+        <p>La U.S. Navy partecipa attivamente in Afghanistan, Iraq e operazioni anti-pirateria globali.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Scopri altre storie di coraggio e innovazione navale</p>
+    <a href="pagina 2.html">Curiosità Navali</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mare, Memorie e Motti</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #003366, #0066cc);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        section {
+            padding: 50px 8%;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: #0066cc;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #0066cc;
+        }
+
+        /* Galleria Fotografica */
+        .galleria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .foto {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .foto img {
+            width: 100%;
+            height: auto;
+            border-bottom: 2px solid #0066cc;
+        }
+
+        .foto p {
+            padding: 15px;
+            font-size: 1.1em;
+            color: #444;
+        }
+
+        /* Diario di bordo */
+        .diario {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .diario h3 {
+            font-size: 2em;
+            color: #003366;
+        }
+
+        .diario p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Frasi celebri e motti */
+        .citazioni {
+            background-color: #003366;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .citazioni blockquote {
+            font-size: 1.5em;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            background: #0066cc;
+            padding: 10px 25px;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+        }
+
+        footer a:hover {
+            background-color: #004c8c;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            header p {
+                font-size: 1.2em;
+            }
+
+            section {
+                padding: 40px 5%;
+            }
+
+            .galleria {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .foto p {
+                font-size: 1em;
+            }
+
+            .diario h3 {
+                font-size: 1.8em;
+            }
+
+            .diario p {
+                font-size: 1.1em;
+            }
+
+            .citazioni blockquote {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1> Mare, Memorie e Motti</h1>
+        <p>Scopri la storia e lasciati ispirare dalle parole degli eroi</p>
+    </header>
+
+    <!-- GALLERIA FOTOGRAFICA -->
+    <section>
+        <h2> Galleria Fotografica</h2>
+        <div class="galleria">
+            <div class="foto">
+                <img src="https://wordpress.wbur.org/wp-content/uploads/2011/07/0704_uss-constitution-768x511.jpg" alt="USS Constitution">
+                <p><strong>USS Constitution</strong> - Una delle navi più famose della storia navale, la "Old Ironsides" ha combattuto nella Guerra del 1812.</p>
+            </div>
+
+            <div class="foto">
+                <img src="https://modernweapon.ru/images/cat/navy/surf/USS-Nimitz-CVN-68_1.jpg" alt="USS Nimitz">
+                <p><strong>USS Nimitz</strong> - Una delle portaerei più grandi e potenti della Marina Militare degli Stati Uniti.</p>
+            </div>
+
+            <div class="foto">
+                <img src="https://th.bing.com/th/id/R.4c3343711ab28062bb98fe3665db028b?rik=MWvh2b54WV3Xew&pid=ImgRaw&r=0" alt="Operazioni di salvataggio">
+                <p><strong>Operazioni di salvataggio</strong> - Le navi della U.S. Navy sono protagoniste di missioni umanitarie e di soccorso in tutto il mondo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIARIO DI BORDO -->
+    <section>
+        <h2>Voci dal Ponte: Diario di Bordo</h2>
+        <div class="diario">
+            <h3>Storie di Coraggio: Il Caso del USS Scorpion</h3>
+            <p>Nel 1968, il sottomarino nucleare USS Scorpion scomparve misteriosamente durante una missione nel Mar Atlantico. Il 22 maggio, mentre rientrava alla base di Norfolk, cessò di comunicare. Il relitto fu trovato nel 1969 a oltre 4.000 metri di profondità, ma nessun superstite fu trovato.
+
+                Le cause della scomparsa sono state oggetto di molte speculazioni. La teoria più accreditata è che un guasto tecnico, probabilmente legato ai siluri a bordo, abbia causato un'esplosione. Tuttavia, alcuni ipotizzarono un attacco sovietico o che l'incidente fosse stato coperto per motivi segreti. Nonostante le indagini, il mistero del Scorpion rimane uno dei più discussi nella storia navale.</p>
+        </div>
+
+        <div class="diario">
+            <h3>Anniversario della Battaglia di Midway</h3>
+            <p>La battaglia di Midway, combattuta tra il 4 e il 7 giugno 1942, fu uno scontro cruciale della Seconda Guerra Mondiale tra la Marina degli Stati Uniti e la Marina Imperiale Giapponese2. Questo evento segnò una svolta decisiva nel conflitto nel Pacifico, bloccando l'espansione giapponese e dando agli Alleati un vantaggio strategico.
+
+                Grazie alla decodifica dei messaggi segreti giapponesi, gli Stati Uniti riuscirono a prepararsi e infliggere pesanti perdite al nemico, affondando quattro portaerei giapponesi e distruggendo numerosi aerei. La vittoria americana indebolì significativamente la flotta giapponese e permise agli Stati Uniti di passare all'offensiva3.
+                
+                Questa battaglia è considerata una delle più importanti della storia militare americana e ha avuto un impatto significativo sull'esito della guerra nel Pacifico</p>
+        </div>
+    </section>
+
+    <!-- FRASI CELEBRI E MOTTI -->
+    <section>
+        <h2>Il Potere delle Parole</h2>
+        <div class="citazioni">
+            <blockquote>“Don't give up the ship!” – Comandante Perry</blockquote>
+            <blockquote>“Semper Fortis” – Sempre Forte, il motto della U.S. Navy</blockquote>
+            <blockquote>“Victory belongs to the most persevering.” – Napoleone Bonaparte</blockquote>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        
+        <a href="pagina 1.html">Torna alla Home</a>
+    </footer>
+
+</body>
+</html>
